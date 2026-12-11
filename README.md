@@ -57,3 +57,7 @@ See [`docs/DETAILS.md`](docs/DETAILS.md) and [`Project-ChromaOS/docs`](https://g
 - [`xiaomi-pad-8-pro-development/android_device_xiaomi_piano-uefi`](https://github.com/xiaomi-pad-8-pro-development/android_device_xiaomi_piano-uefi) — upstream `piano` selector, Visor ESP patches, and Mu-Silicium port
 - [Project Silicium / Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium) & [Project SunUEFI](https://github.com/slwyts/Project-SunUEFI)
 - [Visor BootManager](https://github.com/IO-ZetZor/Visor-BootManager)
+
+## Community
+
+- **QQ Group (交流群)**: `1092274657`
