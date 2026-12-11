@@ -22,7 +22,7 @@ ABL ──► boot.img (Android kernel + selector + Mu-Silicium UEFI)
 
 ### Verified Behavior (`Xiaomi Pad 8 Pro / piano`)
 
-- `piano-uefi-installer.zip` flashed in TWRP patches `boot_a` & `boot_b` cleanly and installs Visor onto an existing GPT `ESP` while preserving existing boot entries (`fydeos/`, `armbian/`, `EFI/Microsoft/`).
+- `piano-uefi-installer.zip` flashed in TWRP patches `boot_a` & `boot_b` cleanly and installs Visor onto an existing GPT `ESP` while preserving existing boot entries (`EFI/Linux/`, `EFI/Microsoft/`, custom BLS entries).
 - Enters UEFI and boots cleanly through Visor.
 - When booting Linux / ChromaOS directly from Visor, copy your board `.dtb` to `\EFI\piano\piano.dtb` on the ESP (`PianoDtbInstall` publishes it as the UEFI FDT configuration table).
 
