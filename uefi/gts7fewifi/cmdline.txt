@@ -1,0 +1,1 @@
+acpi=off audit_backlog_limit=8192 console=tty0 loglevel=7 panic=12 clk_ignore_unused pd_ignore_unused loop.max_part=15 noresume ro cros_efi cros_debug chromiumos.allow_overlayfs enforcing=0 lsm=landlock,lockdown,yama,loadpin,safesetid,selinux,ipe,bpf chroma.partlabel=userdata chroma.fstype=ext4 chroma.img=/fydeos/fydeos.img chroma.rootpart=3 chroma.wait=30

@@ -1,0 +1,15 @@
+{
+  "mu-sm7325": {
+    "url": "https://github.com/Kosiou/unixnu-mu-silicium.git",
+    "commit": "84e48232c1fbf8279c4db5d3642fbd3a002f5e01",
+    "submodules": {
+      ".": ["Common/Mu", "Common/Mu_OEM_Sample", "Mu_Basecore", "Silicon/Silicium/OpensslPkg/Library/OpensslLib/openssl"],
+      "Mu_Basecore": ["BaseTools/Source/C/BrotliCompress/brotli", "MdeModulePkg/Library/BrotliCustomDecompressLib/brotli", "MdeModulePkg/Universal/RegularExpressionDxe/oniguruma", "MdePkg/Library/BaseFdtLib/libfdt", "MdePkg/Library/MipiSysTLib/mipisyst", "SecurityPkg/DeviceSecurity/SpdmLib/libspdm"]
+    }
+  },
+  "aloha": {
+    "url": "https://github.com/qaz6750/mu_aloha_platforms.git",
+    "commit": "9e6cb5f1249d18bab50fecb614b4928f6ed55c8b",
+    "subtree": "Platforms/KodiakPkg/Device/samsung-gts7fewifi"
+  }
+}
