@@ -1,0 +1,4 @@
+72de25543341ba515be3872749b5fe7501468019acb6d8d997ae4a5bb19493fa  toolchains/mu-sm7325/Silicon/Silicium/SiliciumPkg/Applications/UFP/ufpdevicefw.efi
+daf81fcaaae58853f9fa0e8a5fdaec7f44b1ba1d7596ebb7f329ceaa84afd6b8  toolchains/mu-sm7325/Silicon/Silicium/SiliciumPkg/Include/Resources/BootLogo.bmp
+d8db6a75dd779e7a8ef610341bd08b54b9df1c1e91c5fd94e63f504f4ba52564  toolchains/mu-sm7325/Silicon/Silicium/SiliciumPkg/Include/Resources/MassStorage.bmp
+d602b490756db178117647f4032e6556694e9eff1b0db8044c87d225feba5ed7  toolchains/mu-sm7325/Silicon/Silicium/SiliciumPkg/Include/Resources/NoBootOS.bmp
