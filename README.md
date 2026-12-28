@@ -40,7 +40,7 @@ Run the **UEFI Builder (piano)** workflow in GitHub Actions (or build locally â€
 
 ## Project ChromaOS Integration
 
-In [`device-xiaomi-piano`](https://github.com/Project-ChromaOS/device-xiaomi-piano) and [`ChromaOS`](https://github.com/Project-ChromaOS/ChromaOS), declare:
+In [`device_xiaomi/piano`](https://github.com/Project-ChromaOS/device_xiaomi/tree/main/piano) and [`ChromaOS`](https://github.com/Project-ChromaOS/ChromaOS), declare:
 
 ```yaml
 boot:
