@@ -9,7 +9,7 @@ import subprocess
 root = Path(__file__).resolve().parents[3]
 out = root / 'artifacts/output/uefi'
 source = root / 'artifacts/output/backup/boot.img'
-kernel = root / 'device-samsung-gts7fewifi/kernel'
+kernel = root / 'device_samsung/gts7fewifi/kernel'
 fat = out / 'payload.fat'
 boot = out / 'boot.img'
 MiB = 1024 * 1024

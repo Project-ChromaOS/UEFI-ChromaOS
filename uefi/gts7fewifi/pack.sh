@@ -5,7 +5,7 @@ cd "$src/../../.."
 export TMPDIR=$PWD/artifacts/tmp
 out=$PWD/artifacts/output/uefi
 mkdir -p "$out" "$TMPDIR"
-bash ChromaOS/initramfs/build_initrd.sh "$out/initrd-chroma.img" "$PWD/device-samsung-gts7fewifi/initramfs/stage.sh"
+bash ChromaOS/initramfs/build_initrd.sh "$out/initrd-chroma.img" "$PWD/device_samsung/gts7fewifi/initramfs/stage.sh"
 case "${1:-}" in
    --probe) sed 's/$/ t733.probe=1/' "$src/cmdline.txt" >"$out/cmdline.txt" ;;
    --diagnostic) sed 's/$/ t733.diagnostic=1/' "$src/cmdline.txt" >"$out/cmdline.txt" ;;
