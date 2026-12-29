@@ -1,0 +1,2 @@
+# Active local seat only, for the SM-T733 development consoles.
+SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{serial}=="T733UEFI001|T733FYDE001", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="0001", TAG+="uaccess"
