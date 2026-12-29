@@ -1,0 +1,7 @@
+{
+  "aloha": {
+    "url": "https://github.com/qaz6750/mu_aloha_platforms.git",
+    "commit": "9e6cb5f1249d18bab50fecb614b4928f6ed55c8b",
+    "subtree": "Platforms/KodiakPkg/Device/samsung-gts7fewifi"
+  }
+}
